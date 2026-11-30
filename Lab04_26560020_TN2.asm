@@ -1,3 +1,4 @@
+#Student name: Nguyễn Minh Hoàng.
 .data
 classA: .word 72, 55, 90, 48, 63, 85, 39, 77, 60, 94
 classB: .word 45, 81, 66, 50, 92, 38, 70, 59
